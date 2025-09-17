@@ -1,0 +1,1 @@
+a set of functions used for editing or converting strings easily
