@@ -1,0 +1,1 @@
+functions that either really dont fit into categories or functions that i dont want to put into any category
