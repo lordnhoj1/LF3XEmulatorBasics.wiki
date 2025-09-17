@@ -1,1 +1,1 @@
-Welcome to the LF3XEmulatorBasics documentation!
+welcome to the EmulatorBasics documentation!!! i will post how to use each function below n stuff.
